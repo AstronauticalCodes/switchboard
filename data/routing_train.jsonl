@@ -1,0 +1,120 @@
+{"prompt": "What is the capital of Portugal?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Define HTTP status code 429 in one sentence.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Convert 72 degrees Fahrenheit to Celsius.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does DNS stand for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "List three common HTTP methods used in REST APIs.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What year was Python first released?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Give a one-line explanation of what a SQL index does.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How many bytes are in a kilobyte?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name the default port for HTTPS traffic.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the difference between a list and a tuple in Python?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a git command to check the current branch name.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does ACID stand for in databases?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Translate 'Good morning, how are you?' into Spanish.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the time complexity of looking up a key in a hash table?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Explain what JSON stands for.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Which Linux command prints the working directory?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the boiling point of water at sea level in Kelvin?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "State the primary purpose of a load balancer.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Give two examples of NoSQL databases.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is a Docker image?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does CORS stand for in web browsers?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name the protocol used to securely transfer files over SSH.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the default port for PostgreSQL?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Explain what an environment variable is.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What command creates a new virtual environment in Python 3?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is a UUID used for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "List the three primary colors in additive RGB lighting.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does YAML stand for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How do you exit vim without saving changes?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the difference between GET and POST in HTTP?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the purpose of a robots.txt file?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name three popular Python web frameworks.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does TLS stand for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the chemical symbol for potassium?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Who wrote the book Clean Code?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does CPU stand for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Give a one-sentence definition of latency.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is a primary key in a relational table?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name the default branch name commonly used in modern Git repos.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the purpose of a health check endpoint in an API?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does LRU stand for in caching?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the port number for Redis by default?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Define idempotency briefly.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is pip used for in Python?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How many bits are in an IPv4 address?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does CLI stand for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name two common image formats used on the web.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is a cron job?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does TTL mean in caching?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Explain what a README file is for.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is the square root of 144?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Give a brief definition of throughput.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does SSH stand for?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name the HTTP header used to pass a bearer token.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is SQLite?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Which HTTP status code indicates a resource was created?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What does JSONL format mean?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Name one advantage of using connection pooling.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is cosine similarity bounded between for normalized vectors?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "What is a reverse proxy?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Summarize in two bullets: Our Q3 deployment moved 40% of static assets to a CDN, reducing origin bandwidth by 28% and cutting median page load from 1.8s to 1.1s.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Extract the sender, date, and action item from this note: 'From Priya on Oct 14: Please rotate the staging API keys before Friday noon.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Rewrite this sentence more concisely: 'Due to the fact that the server experienced high load, requests timed out.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Convert these meeting notes into 3 bullet points: Team agreed to freeze schema changes Wednesday, run load tests Thursday, and cut release branch Friday.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Give a one-sentence TLDR: Redis stores data primarily in memory for sub-millisecond reads while optionally persisting snapshots to disk.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Pull out all email addresses from: 'Contact support@acme.io or billing@acme.io for invoice updates.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Format these items as a JSON array of strings: apples, bananas, cherries.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Classify the sentiment of this review as positive, neutral, or negative: 'Shipping took two days and the keyboard feels solid.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize the bug report in 15 words: 'Users on Safari 17 see a blank login modal when third-party cookies are disabled.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "List the dates mentioned in: 'Sprint starts Nov 3, code freeze Nov 14, release Nov 18.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Turn this changelog line into user-facing copy: 'fix: handle null avatar URL in profile serializer'.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Extract the company name and revenue figure: 'Northstar Labs reported $4.2M ARR in Q2.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize in one sentence: 'PyTorch tensors support GPU and Apple MPS acceleration for fast matrix operations.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Identify the topic of this paragraph: 'Kubernetes schedules pods across worker nodes and restarts unhealthy containers automatically.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Give 3 keywords describing: 'Vector databases index high-dimensional embeddings for fast approximate nearest neighbor search.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Clean up punctuation in: 'we shipped v2.1 yesterday everything looks stable so far'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize the incident status: 'Database failover completed in 18 seconds; checkout API error rate returned to 0.02%.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Extract the metric and percentage change: 'Memory usage dropped by 34% after switching from pickle to msgpack.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Write a subject line for an email announcing scheduled maintenance on Sunday from 2am to 3am UTC.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Convert '2026-12-02' into 'December 2, 2026'.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize in 2 bullets: 'The billing worker retries failed webhooks up to 5 times with exponential backoff and logs permanent failures to dead-letter storage.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "List the technologies mentioned: 'We migrated our queue from RabbitMQ to Redis Streams and kept Postgres for billing.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Give a short title for: 'A guide to setting up read replicas in PostgreSQL 16 without downtime.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Classify this support ticket into billing, auth, or bug: 'My password reset link expired immediately after clicking it.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Extract the error code and service name: 'payments-api returned ERR_GATEWAY_TIMEOUT after 30s.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Condense this Slack update into one sentence: 'Hey folks, just merged the caching fix, staging looks green, will monitor prod after lunch.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "List the pros mentioned: 'SQLite requires zero external servers, ships in Python's stdlib, and handles concurrent reads well.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Normalize these phone numbers to digits only: '(415) 555-0192, +1-415-555-0144'.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize the policy rule: 'All outbound webhooks must be signed with HMAC-SHA256 using the workspace secret.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Identify the owner and deadline: 'Arjun will benchmark the new embedding model by Thursday.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Paraphrase politely: 'Your config file is wrong and missing the port field.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Extract key-value pairs as YAML from: 'host is localhost, port is 8000, debug is false'.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize this commit message: 'perf: batch embed prompts before similarity scoring to avoid per-item overhead'.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "What action is requested in: 'Could you please grant read access on the analytics bucket to ci-runner?'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Write a 1-line PR description for adding a /health endpoint that returns status ok.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Pull out the versions from: 'Upgraded FastAPI from 0.110 to 0.115 and Pydantic to 2.9.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize: 'Caching embeddings cut median request latency from 420ms to 14ms on repeated FAQ traffic.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Format 'user_id, email, created_at' as a SQL SELECT list from table users.", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Classify whether this prompt asks for code or general info: 'What time zone is Bengaluru in?'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Summarize the conclusion: 'Across 100 test queries, 38% matched cached answers with zero degradation in human rating.'", "category": "summarization", "needs_frontier": 0}
+{"prompt": "Write a Python function to check if a string is a palindrome.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a bash command to count lines in app.log.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Show how to read a JSON file in Python using pathlib.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a SQL query to count total rows in the orders table.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How do you sort a Python list of dicts by the 'score' key?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a Dockerfile FROM python:3.11-slim snippet that copies requirements.txt.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Show a regex to match a standard 5-digit US zip code.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a Python list comprehension that squares even numbers from 0 to 10.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Show how to make an async GET request with httpx in Python.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a FastAPI route returning {'status': 'ok'}.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How do you compute cosine similarity between two 1D NumPy arrays?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a SQL query to fetch the 5 most recent users ordered by created_at.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Show how to set a timeout of 5 seconds in Python requests.get.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a Python function to flatten one level of nested lists.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How do you create a Pydantic BaseModel with name and age fields?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a git command to view the last 5 commits in one-line format.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Show how to format a float to 2 decimal places in an f-string.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a Python snippet to deduplicate a list while preserving order.", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "How do you measure elapsed milliseconds using time.perf_counter()?", "category": "simple_qa", "needs_frontier": 0}
+{"prompt": "Write a pytest test checking that 2 + 2 == 4.", "category": "simple_qa", "needs_frontier": 0}
