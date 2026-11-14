@@ -1,0 +1,15 @@
+{
+  "samples_total": 220,
+  "train_size": 154,
+  "val_size": 33,
+  "test_size": 33,
+  "best_epoch": 4,
+  "val_loss": 0.0556,
+  "test_accuracy": 1.0,
+  "test_f1": 1.0,
+  "test_precision": 1.0,
+  "test_recall": 1.0,
+  "test_roc_auc": 1.0,
+  "embedding_backend": "sentence_transformers",
+  "weights_path": "artifacts/router.pt"
+}
