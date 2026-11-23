@@ -1,0 +1,7 @@
+strategy,cache_threshold,route_threshold,total_prompts,accuracy_pct,accuracy_retention_pct,cost_usd,cost_savings_pct,cache_hit_rate_pct,slm_rate_pct,llm_rate_pct,false_cache_hits,p50_latency_ms,p95_latency_ms
+always_llm,-,-,120,98.33,100.0,0.022196,0.0,0.0,0.0,100.0,0,804.4,1056.0
+always_slm,-,-,120,62.5,63.56,0.003688,83.38,0.0,100.0,0.0,0,187.6,269.0
+length_heuristic,-,-,120,76.67,77.97,0.009106,58.97,0.0,81.67,18.33,0,234.9,1042.4
+cache_only,0.86,-,120,98.33,100.0,0.017973,19.02,19.17,0.0,80.83,0,664.8,1052.8
+router_only,-,0.50,120,96.67,98.31,0.019783,10.87,0.0,45.0,55.0,0,784.1,1056.1
+switchboard,0.86,0.50,120,96.67,98.31,0.016053,27.68,19.17,36.67,44.17,0,146.9,1052.8
