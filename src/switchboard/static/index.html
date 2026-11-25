@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Switchboard — LLM/SLM Router &amp; Cache Gateway</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div>
+          <h1>Switchboard</h1>
+          <p class="subtitle">Semantic Vector Cache &amp; PyTorch LLM/SLM Router</p>
+        </div>
+      </div>
+      <div class="status-group">
+        <span id="health-pill" class="pill pill-neutral">Connecting...</span>
+        <button id="clear-cache-btn" type="button" class="btn btn-secondary">Clear Cache</button>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Gateway telemetry">
+      <article class="kpi-card">
+        <span class="kpi-label">Total Requests</span>
+        <strong id="kpi-requests" class="kpi-value">0</strong>
+        <span id="kpi-split" class="kpi-sub">0 cache · 0 SLM · 0 LLM</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Cache Hit Rate</span>
+        <strong id="kpi-hit-rate" class="kpi-value accent-cyan">0.0%</strong>
+        <span id="kpi-cache-entries" class="kpi-sub">0 cached entries</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Cost Savings</span>
+        <strong id="kpi-savings" class="kpi-value accent-green">0.0%</strong>
+        <span id="kpi-saved-usd" class="kpi-sub">$0.000000 saved</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Latency (p50 / p95)</span>
+        <strong id="kpi-latency" class="kpi-value accent-indigo">0.0 / 0.0 ms</strong>
+        <span class="kpi-sub">End-to-end gateway timing</span>
+      </article>
+    </section>
+
+    <main class="workspace">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Routing Playground</h2>
+          <div class="presets" role="group" aria-label="Sample prompts">
+            <button type="button" class="chip" data-prompt="Which TCP port does PostgreSQL listen on by default?">Simple QA</button>
+            <button type="button" class="chip" data-prompt="What is the default TCP port that PostgreSQL listens on?">Paraphrase</button>
+            <button type="button" class="chip" data-prompt="Summarize in two bullets: Enabling HTTP gzip compression cut JSON payload sizes by 72% and lowered bandwidth costs.">Summarize</button>
+            <button type="button" class="chip" data-prompt="Design a multi-region active-active rate limiter using Redis CRDT counters and debug potential split-brain drift step by step.">Architecture</button>
+          </div>
+        </div>
+
+        <form id="prompt-form" class="prompt-form">
+          <label for="prompt-input" class="sr-only">Prompt</label>
+          <textarea id="prompt-input" rows="3" placeholder="Enter a prompt to test semantic caching and PyTorch routing..." required></textarea>
+          <div class="form-controls">
+            <label class="checkbox-label">
+              <input id="bypass-cache" type="checkbox">
+              <span>Bypass semantic cache</span>
+            </label>
+            <button id="send-btn" type="submit" class="btn btn-primary">Route &amp; Execute</button>
+          </div>
+        </form>
+
+        <div class="sliders">
+          <div class="slider-item">
+            <div class="slider-top">
+              <label for="cache-slider">Cache Similarity Threshold (tau_cache)</label>
+              <span id="cache-val" class="mono">0.90</span>
+            </div>
+            <input id="cache-slider" type="range" min="0.70" max="0.98" step="0.01" value="0.90">
+          </div>
+          <div class="slider-item">
+            <div class="slider-top">
+              <label for="route-slider">Frontier Route Threshold (tau_route)</label>
+              <span id="route-val" class="mono">0.50</span>
+            </div>
+            <input id="route-slider" type="range" min="0.10" max="0.90" step="0.05" value="0.50">
+          </div>
+        </div>
+
+        <div id="result-card" class="result-card">
+          <div class="result-meta">
+            <span id="res-badge" class="route-badge badge-idle">READY</span>
+            <span id="res-model" class="mono muted">No request executed yet</span>
+            <span id="res-latency" class="mono muted"></span>
+          </div>
+          <div class="stage-grid">
+            <div><span class="stage-k">Similarity</span><strong id="res-sim" class="mono">-</strong></div>
+            <div><span class="stage-k">P(Frontier)</span><strong id="res-prob" class="mono">-</strong></div>
+            <div><span class="stage-k">Embed / Cache</span><strong id="res-ec" class="mono">-</strong></div>
+            <div><span class="stage-k">Saved</span><strong id="res-saved" class="mono">-</strong></div>
+          </div>
+          <pre id="res-output" class="output-box">Send a prompt or pick a preset above to inspect live routing telemetry.</pre>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Traffic Mix &amp; Request Log</h2>
+          <span class="muted mono" id="threshold-tag">cache=0.90 · route=0.50</span>
+        </div>
+
+        <div class="mix-bar" aria-label="Traffic split bar">
+          <div id="bar-cache" class="mix-seg seg-cache" style="width: 0%"></div>
+          <div id="bar-slm" class="mix-seg seg-slm" style="width: 0%"></div>
+          <div id="bar-llm" class="mix-seg seg-llm" style="width: 0%"></div>
+        </div>
+        <div class="mix-legend">
+          <span><i class="dot dot-cache"></i>Cache Hit</span>
+          <span><i class="dot dot-slm"></i>SLM</span>
+          <span><i class="dot dot-llm"></i>Frontier LLM</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Route</th>
+                <th>Prompt</th>
+                <th>Sim</th>
+                <th>P(LLM)</th>
+                <th>Latency</th>
+                <th>Saved</th>
+              </tr>
+            </thead>
+            <tbody id="log-body">
+              <tr>
+                <td colspan="6" class="empty-row">Waiting for requests...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
